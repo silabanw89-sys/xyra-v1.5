@@ -1,0 +1,25 @@
+{
+  "name": "xyra-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot with Permanent Voice Lock and MySQL Integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop xyra-bot",
+    "pm2:restart": "pm2 restart xyra-bot",
+    "pm2:logs": "pm2 logs xyra-bot",
+    "pm2:status": "pm2 status",
+    "pm2:monit": "pm2 monit",
+    "deploy": "bash start.sh"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@distube/ytdl-core": "^5.2.0",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "libsodium-wrappers": "^0.7.13",
+    "mysql2": "^3.9.2",
+    "opusscript": "^0.0.8"
+  }
+}
